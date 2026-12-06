@@ -132,7 +132,22 @@ kuran-hadis-portali/
 
 ## 📋 Güncellemeler & Sürüm Geçmişi (Changelog)
 
-### 🌟 v1.3 (Son Güncelleme)
+### 🌟 v1.4 (Son Güncelleme: Güvenlik, Performans ve Kurulum)
+* **🔒 Güvenlik:**
+  * URL parametrelerindeki (`?q=`, `?sure=`, `?view=`) JavaScript'e gömülmesi düzeltildi. Önceki yöntem `</script>` ile kod enjeksiyonuna (yansıyan XSS) açıktı; değerler artık `json_encode` + HEX kaçışlarıyla `window.KURAN_INIT` üzerinden aktarılıyor.
+  * Push abonelik uçlarına IP başına dakikada 20 istek sınırı eklendi (aşılırsa `429`).
+  * `.htaccess` ile `quran.db`, `db.php` ve yedek/kaynak dosyalar tarayıcıdan erişilemez hale getirildi; klasör listeleme kapatıldı.
+* **🧩 Kod düzeni:**
+  * `index.php` içindeki inline CSS ve JS dosyaları `assets/app.css`, `assets/app.js` ve `assets/pwa.js` olarak ayrıldı (`index.php` ~5700 → ~1100 satır).
+  * Push anahtar/abonelik dizini `KURAN_PUSH_DIR` ortam değişkeniyle ayarlanabilir hale geldi (varsayılan: `/var/lib/kuran-push`).
+* **📴 Service Worker (çevrimdışı):**
+  * Önbellek sürümü `kuran-v2`; eski önbellek aktivasyonda temizlenir.
+  * Ön yükleme dosyalarından biri eksik olsa bile kurulum devam eder.
+  * API önbelleği en fazla 40 yanıtla sınırlandı.
+  * `app.js`, `app.css` ve `pwa.js` çevrimdışı önbelleğe alındı.
+* **⚠️ Sunucu gereksinimi:** `mbstring`, `pdo_sqlite` ve `sqlite3` PHP eklentilerinin açık olması gerekir.
+
+### 🌟 v1.3
 * **🕌 81 İl Namaz Vakitleri & Hadis-i Şerif Bildirim Modülü:**
   * Türkiye'nin tüm 81 ili için Diyanet uyumlu anlık vakitler.
   * Canlı saniyelik geri sayım sayacı ve aktif vakit aydınlatması.

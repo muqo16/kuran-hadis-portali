@@ -1,0 +1,137 @@
+{
+  "surum": 1,
+  "kartlar": [
+    {
+      "id": "cuma-1",
+      "category": "cuma",
+      "categoryLabel": "Hayırlı Cumalar",
+      "icon": "fa-kaaba",
+      "title": "Hayırlı ve Bereketli Cumalar",
+      "arabic": "رَبَّنَا آتِنَا مِن لَّدُنكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا",
+      "verseRef": "Kehf Suresi, 10. Ayet",
+      "translation": "Ey Rabbimiz! Bize katından bir rahmet ver ve içinde bulunduğumuz durumdan bize bir kurtuluş ve başarı yolu hazırla.",
+      "dua": "Cumanız mübarek olsun. Rabbim gönlünüze ferahlık, hanenize bereket, ömrünüze sağlık ihsan eylesin."
+    },
+    {
+      "id": "cuma-2",
+      "category": "cuma",
+      "categoryLabel": "Hayırlı Cumalar",
+      "icon": "fa-kaaba",
+      "title": "Nurlu ve Huzurlu Cumalar",
+      "arabic": "يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا نُودِيَ لِلصَّلَاةِ مِن يَوْمِ الْجُمُعَةِ فَاسْعَوْا إِلَىٰ ذِكْرِ اللَّهِ",
+      "verseRef": "Cuma Suresi, 9. Ayet",
+      "translation": "Ey iman edenler! Cuma günü namaz için çağrı yapıldığında, hemen Allah’ın zikrine koşun ve alışverişi bırakın. Eğer bilirseniz bu sizin için daha hayırlıdır.",
+      "dua": "Rabbim dualarınızı kabul, kalbinizi sevgisiyle doldursun. Hayırlı Cumalar."
+    },
+    {
+      "id": "cuma-3",
+      "category": "cuma",
+      "categoryLabel": "Hayırlı Cumalar",
+      "icon": "fa-kaaba",
+      "title": "Gönül Aydınlığı Cuma Mesajı",
+      "arabic": "اللَّهُ لَطِيفٌ بِعِبَادِهِ يَرْزُقُ مَن يَشَاءُ ۖ وَهُوَ الْقَوِيُّ الْعَزِيزُ",
+      "verseRef": "Şûra Suresi, 19. Ayet",
+      "translation": "Allah, kullarına karşı çok lütufkârdır. Dilediğini rızıklandırır. O güçlüdür, üstündür.",
+      "dua": "Allah’ın sonsuz lütfu ve rahmeti üzerinize olsun. Selam ve dua ile hayırlı cumalar."
+    },
+    {
+      "id": "ramazan-1",
+      "category": "ramazan",
+      "categoryLabel": "Ramazan-ı Şerif",
+      "icon": "fa-moon",
+      "title": "Hayırlı Ramazanlar & Bereketli İftarlar",
+      "arabic": "شَهْرُ رَمَضَانَ الَّذِي أُنزِلَ فِيهِ الْقُرْآنُ هُدًى لِّلنَّاسِ وَبَيِّنَاتٍ مِّنَ الْهُدَىٰ وَالْفُرْقَانِ",
+      "verseRef": "Bakara Suresi, 185. Ayet",
+      "translation": "O Ramazan ayı ki, insanlara bir rehber, hidayetin ve doğruyu yanlıştan ayıran ölçünün apaçık delilleri olarak Kur'an onda indirilmiştir.",
+      "dua": "On bir ayın sultanı Ramazan-ı Şerif hanenize huzur, sofranıza bereket getirsin. Oruçlarınız kabul olsun."
+    },
+    {
+      "id": "ramazan-2",
+      "category": "ramazan",
+      "categoryLabel": "Ramazan & Dua",
+      "icon": "fa-moon",
+      "title": "İcabet ve Mağfiret Vakti",
+      "arabic": "وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ",
+      "verseRef": "Bakara Suresi, 186. Ayet",
+      "translation": "Kullarım sana beni sorduklarında, şüphesiz ben çok yakınım. Bana dua ettiği vakit dua edenin dileğine karşılık veririm.",
+      "dua": "Tuttuğunuz oruçlar, ettiğiniz samimi dualar dergâh-ı izzette kabul olsun. Hayırlı Ramazanlar."
+    },
+    {
+      "id": "kadir-1",
+      "category": "kadir",
+      "categoryLabel": "Kadir Gecesi",
+      "icon": "fa-star",
+      "title": "Kadir Gecemiz Mübarek Olsun",
+      "arabic": "لَيْلَةُ الْقَدْرِ خَيْرٌ مِّنْ أَلْفِ شَهْرٍ",
+      "verseRef": "Kadir Suresi, 3. Ayet",
+      "translation": "Kadir gecesi bin aydan daha hayırlıdır. Melekler ve Ruh, Rablerinin izniyle her iş için o gecede iner de iner. Bir esenliktir o; ta şafak sökünceye kadar.",
+      "dua": "Bin aydan hayırlı bu kutlu gecede Rabbim günahlarımızı bağışlasın, kalplerimize hidayet ve esenlik indirsin."
+    },
+    {
+      "id": "bayram-1",
+      "category": "bayram",
+      "categoryLabel": "Bayram Tebriği",
+      "icon": "fa-star-and-crescent",
+      "title": "Ramazan & Kurban Bayramı Tebriği",
+      "arabic": "إِنَّمَا الْمُؤْمِنُونَ إِخْوَةٌ فَأَصْلِحُوا بَيْنَ أَخَوَيْكُمْ",
+      "verseRef": "Hucurat Suresi, 10. Ayet",
+      "translation": "Müminler ancak kardeştirler. Öyleyse kardeşlerinizin arasını düzeltin ve Allah'tan korkun ki esirgenesiniz.",
+      "dua": "Sevdiklerinizle birlikte sağlık, neşe, huzur ve barış dolu nice bayramlara kavuşmanız dileğiyle. Bayramınız kutlu olsun."
+    },
+    {
+      "id": "kandil-1",
+      "category": "kandil",
+      "categoryLabel": "Kandil Tebriği",
+      "icon": "fa-wand-magic-sparkles",
+      "title": "Miraç & Berat Kandili Tebriği",
+      "arabic": "سُبْحَانَ الَّذِي أَسْرَىٰ بِعَبْدِهِ لَيْلًا مِّنَ الْمَسْجِدِ الْحَرَامِ إِلَى الْمَسْجِدِ الْأَقْصَى",
+      "verseRef": "İsra Suresi, 1. Ayet",
+      "translation": "Kutludur o Zat ki, kulunu geceleyin Mescid-i Haram'dan çevresini bereketlendirdiğimiz Mescid-i Aksa'ya yürüttü.",
+      "dua": "Kandiliniz mübarek olsun. Bu nurlu gecenin tüm İslam âlemine esenlik, adalet, merhamet ve aydınlık getirmesini dilerim."
+    },
+    {
+      "id": "kandil-2",
+      "category": "kandil",
+      "categoryLabel": "Mevlid Kandili",
+      "icon": "fa-wand-magic-sparkles",
+      "title": "Mevlid Kandiliniz Mübarek Olsun",
+      "arabic": "وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِّلْعَالَمِينَ",
+      "verseRef": "Enbiya Suresi, 107. Ayet",
+      "translation": "Biz seni ancak âlemlere bir rahmet olarak gönderdik.",
+      "dua": "Âlemlere rahmet olarak gönderilen Peygamber Efendimizin ahlakıyla ahlaklanmayı Rabbim cümlemize nasip etsin. Hayırlı kandiller."
+    },
+    {
+      "id": "dua-1",
+      "category": "dua",
+      "categoryLabel": "İnşirah & Şifa",
+      "icon": "fa-hands-praying",
+      "title": "Gönül Ferahlığı & Şifa Duası",
+      "arabic": "فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ﴿٥﴾ إِنَّ مَعَ الْعُسْرِ يُسْرًا",
+      "verseRef": "İnşirah Suresi, 5-6. Ayetler",
+      "translation": "Elbette zorluğun yanında bir kolaylık vardır. Gerçekten zorlukla beraber bir kolaylık vardır.",
+      "dua": "Rabbim daralan göğsünüze inşirah ferahlığı, tüm dertlerinize deva, hastalarınıza acil şifalar lütfeylesin."
+    },
+    {
+      "id": "dua-2",
+      "category": "dua",
+      "categoryLabel": "Sabır & Şükür",
+      "icon": "fa-hands-praying",
+      "title": "Şükür ve Nimet Duası",
+      "arabic": "لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ",
+      "verseRef": "İbrahim Suresi, 7. Ayet",
+      "translation": "Andolsun, eğer şükrederseniz size olan nimetimi mutlaka artırırım.",
+      "dua": "Sahip olduğumuz tüm güzellikler için Yüce Yaradan’a şükürler olsun. Rabbim şükrümüzü ve nimetlerimizi artırsın."
+    },
+    {
+      "id": "ozturk-1",
+      "category": "ozturk",
+      "categoryLabel": "Tefekkür & Hikmet",
+      "icon": "fa-feather-pointed",
+      "title": "Kur'an ile Aydınlanma & Tefekkür",
+      "arabic": "أَفَلَا يَتَدَبَّرُونَ الْقُرْآنَ أَمْ عَلَىٰ قُلُوبٍ أَقْفَالُهَا",
+      "verseRef": "Muhammed Suresi, 24. Ayet",
+      "translation": "Onlar Kur'an'ı derin derin düşünmüyorlar mı? Yoksa kalpleri üzerinde kilitler mi var?",
+      "dua": "Rabbim bizleri Kur'an-ı Kerim'i akıl, samimiyet ve ahlakla tefekkür edenlerden eylesin."
+    }
+  ]
+}

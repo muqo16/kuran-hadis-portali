@@ -1,0 +1,27 @@
+# Kur'an Portalı — erişim sertleştirme (Apache 2.4 / 2.2 uyumlu)
+# Not: Sunucu Apache değilse bu kuralların eşdeğerini sunucu yapılandırmasına eklemelisiniz.
+
+# Klasör listelemeyi kapat
+Options -Indexes
+
+# Veritabanı, yedek ve kaynak/script dosyaları doğrudan indirilemesin
+<FilesMatch "\.(db|sqlite|sqlite3|bak|sql|py|log)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+# db.php yalnızca sunucu tarafında require edilir; tarayıcıdan erişilmesin
+<Files "db.php">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</Files>

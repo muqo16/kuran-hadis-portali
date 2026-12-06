@@ -1,0 +1,314 @@
+/* Kur'an Portalı — ana stil (index.php'den ayrıldı) */
+        .arabic-text {
+            font-family: 'Amiri Quran', 'Amiri', serif;
+            line-height: 2.4;
+            direction: rtl;
+            text-align: right;
+            word-spacing: 4px;
+        }
+        .highlight {
+            background-color: #fef08a;
+            color: #854d0e;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: 700;
+            border-bottom: 2px solid #eab308;
+        }
+        .dark .highlight {
+            background-color: rgba(245, 158, 11, 0.35);
+            color: #fef08a;
+            border-bottom: 2px solid #f59e0b;
+        }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: rgba(0, 0, 0, 0.04);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+        .dark ::-webkit-scrollbar-track {
+            background: rgba(17, 24, 39, 0.4);
+        }
+        .dark ::-webkit-scrollbar-thumb {
+            background: #334155;
+        }
+        .dark ::-webkit-scrollbar-thumb:hover {
+            background: #475569;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* =========================================================================
+           FERAHLATICI VE HUZUR VERİCİ KREM TEMA (GÖZÜ YORMAYAN PREMIUM AÇIK TEMA)
+           ========================================================================= */
+        html.light body {
+            background-color: #fbf8f1 !important;
+            color: #27272a !important;
+        }
+        html.light header {
+            background-color: #ffffff !important;
+            border-color: #eaddc7 !important;
+            box-shadow: 0 4px 20px -2px rgba(80, 55, 20, 0.05) !important;
+        }
+        html.light header .border-b {
+            border-color: #f2ebd9 !important;
+        }
+        html.light header h1, html.light h2, html.light h3, html.light h4 {
+            color: #18181b !important;
+        }
+        html.light header p {
+            color: #52525b !important;
+        }
+        
+        /* Navigasyon Butonları */
+        html.light .nav-btn {
+            background-color: #f4eee2 !important;
+            border: 1px solid #e5d9c3 !important;
+            color: #443729 !important;
+        }
+        html.light .nav-btn:hover {
+            background-color: #ede3d0 !important;
+            color: #047857 !important;
+            border-color: #a7f3d0 !important;
+        }
+        html.light .nav-btn.bg-emerald-600,
+        html.light .nav-btn.active {
+            background-color: #047857 !important;
+            border-color: #047857 !important;
+            color: #ffffff !important;
+            box-shadow: 0 2px 10px rgba(4, 120, 87, 0.25) !important;
+        }
+        html.light .nav-btn span.font-mono,
+        html.light .nav-btn span.font-bold {
+            background-color: #e8ddc7 !important;
+            color: #382a1d !important;
+        }
+        html.light .nav-btn.bg-emerald-600 span.font-mono,
+        html.light .nav-btn.bg-emerald-600 span.font-bold {
+            background-color: rgba(255, 255, 255, 0.25) !important;
+            color: #ffffff !important;
+        }
+
+        /* Kartlar (Ayet, Hadis, Sure, Tebrik, Arama Kutuları) */
+        html.light .ayah-card,
+        html.light .hadith-card,
+        html.light .surah-card,
+        html.light .greetings-card,
+        html.light #view-search > div:first-child,
+        html.light #view-hadiths > div:first-child,
+        html.light #view-surahs > div:first-child,
+        html.light #view-juz > div:first-child,
+        html.light #view-pages > div:first-child,
+        html.light #view-favorites > div:first-child,
+        html.light #view-sajdah > div:first-child,
+        html.light #view-topics > div:first-child,
+        html.light #view-greetings > div:first-child,
+        html.light #reader-surah-header,
+        html.light #search-header,
+        html.light #search-empty {
+            background-color: #ffffff !important;
+            border-color: #ebdcc4 !important;
+            color: #27272a !important;
+            box-shadow: 0 4px 20px -2px rgba(80, 55, 20, 0.05), 0 1px 3px rgba(0, 0, 0, 0.02) !important;
+        }
+        html.light .hadith-card:hover,
+        html.light .ayah-card:hover,
+        html.light .surah-card:hover,
+        html.light .greetings-card:hover {
+            border-color: #10b981 !important;
+            box-shadow: 0 8px 30px -4px rgba(4, 120, 87, 0.12) !important;
+        }
+
+        /* Tüm Koyu Arka Plan Sınıflarının Açık Temadaki Zarif Karşılıkları */
+        html.light [class*="bg-gray-900"],
+        html.light [class*="bg-gray-950"],
+        html.light [class*="bg-gray-850"] {
+            background-color: #fdfbf7 !important;
+            border-color: #ebdcc4 !important;
+            color: #27272a !important;
+        }
+        html.light [class*="bg-gray-800"] {
+            background-color: #f5efe3 !important;
+            border-color: #e5d9c3 !important;
+            color: #3f3f46 !important;
+        }
+        html.light [class*="border-gray-800"],
+        html.light [class*="border-gray-700"] {
+            border-color: #ebdcc4 !important;
+        }
+        html.light [class*="text-gray-100"],
+        html.light [class*="text-gray-200"],
+        html.light [class*="text-gray-300"],
+        html.light [class*="text-white"] {
+            color: #18181b !important;
+        }
+        html.light [class*="text-gray-400"],
+        html.light [class*="text-gray-500"] {
+            color: #64748b !important;
+        }
+
+        /* Yazı Tipleri ve Metin Kutuları */
+        html.light .arabic-text {
+            color: #111827 !important;
+            font-weight: 500;
+        }
+        html.light .meal-content {
+            color: #27272a !important;
+            font-weight: 400;
+        }
+        html.light .transliteration-container {
+            background-color: #f6faf7 !important;
+            border-color: #c7ebd7 !important;
+            color: #065f46 !important;
+        }
+        html.light [id^="compare-box-"] {
+            background-color: #fdfaf4 !important;
+            border-color: #ebdcc4 !important;
+        }
+        html.light [id^="note-box-"] {
+            background-color: #f0fdf4 !important;
+            border-color: #bbf7d0 !important;
+        }
+
+        /* İnput, Select ve Arama Alanları */
+        html.light input,
+        html.light select,
+        html.light textarea {
+            background-color: #ffffff !important;
+            border-color: #d8cbbb !important;
+            color: #18181b !important;
+        }
+        html.light input::placeholder {
+            color: #94a3b8 !important;
+        }
+        html.light input:focus,
+        html.light select:focus,
+        html.light textarea:focus {
+            border-color: #059669 !important;
+            box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.12) !important;
+        }
+
+        /* Rozetler ve Vurgu Renkleri */
+        html.light .bg-emerald-950,
+        html.light .bg-emerald-900\/40,
+        html.light .bg-emerald-950\/80,
+        html.light .bg-emerald-950\/60,
+        html.light .bg-emerald-950\/30 {
+            background-color: #ecfdf5 !important;
+            color: #047857 !important;
+            border-color: #a7f3d0 !important;
+        }
+        html.light .text-emerald-400,
+        html.light .text-emerald-300 {
+            color: #047857 !important;
+        }
+        html.light .bg-amber-950,
+        html.light .bg-amber-950\/60,
+        html.light .bg-amber-950\/30,
+        html.light .bg-amber-950\/20 {
+            background-color: #fffbeb !important;
+            color: #b45309 !important;
+            border-color: #fde68a !important;
+        }
+        html.light .text-amber-400,
+        html.light .text-amber-300,
+        html.light .text-amber-200\/90 {
+            color: #b45309 !important;
+        }
+        html.light .bg-blue-950,
+        html.light .bg-blue-950\/60 {
+            background-color: #eff6ff !important;
+            color: #1d4ed8 !important;
+            border-color: #bfdbfe !important;
+        }
+        html.light .text-blue-400 {
+            color: #1d4ed8 !important;
+        }
+        html.light .bg-purple-950 {
+            background-color: #faf5ff !important;
+            color: #7e22ce !important;
+            border-color: #e9d5ff !important;
+        }
+        html.light .text-purple-300 {
+            color: #7e22ce !important;
+        }
+
+        /* Hadis Kategori Butonları */
+        html.light .hadith-cat-btn {
+            background-color: #f4eee2 !important;
+            border: 1px solid #e5d9c3 !important;
+            color: #443729 !important;
+        }
+        html.light .hadith-cat-btn:hover {
+            background-color: #ede3d0 !important;
+            color: #047857 !important;
+            border-color: #a7f3d0 !important;
+        }
+        html.light .hadith-cat-btn.bg-emerald-600 {
+            background-color: #047857 !important;
+            border-color: #047857 !important;
+            color: #ffffff !important;
+        }
+
+        /* Sabit Ses Oynatıcı Barı */
+        html.light #global-audio-player {
+            background-color: #ffffff !important;
+            border-color: #e4d7c0 !important;
+            color: #18181b !important;
+            box-shadow: 0 -6px 25px rgba(80, 55, 20, 0.08) !important;
+        }
+        html.light #global-audio-player select,
+        html.light #global-audio-player button:not(#global-play-btn) {
+            background-color: #f7f2e7 !important;
+            border-color: #dfd2b9 !important;
+            color: #27272a !important;
+        }
+
+        .audio-wave {
+            display: inline-flex;
+            align-items: center;
+            gap: 2px;
+            height: 14px;
+        }
+        .audio-wave span {
+            width: 3px;
+            background-color: #10b981;
+            border-radius: 2px;
+            animation: wave 1s infinite ease-in-out;
+        }
+        .audio-wave span:nth-child(2) { animation-delay: 0.2s; }
+        .audio-wave span:nth-child(3) { animation-delay: 0.4s; }
+        @keyframes wave {
+            0%, 100% { height: 4px; }
+            50% { height: 14px; }
+        }
+        @media print {
+            header, nav, #global-audio-player, #search-form, .action-buttons, .no-print {
+                display: none !important;
+            }
+            body {
+                background: white !important;
+                color: black !important;
+            }
+            .ayah-card, .hadith-card {
+                border: 1px solid #ccc !important;
+                page-break-inside: avoid;
+                margin-bottom: 20px;
+                color: black !important;
+            }
+        }
+        #header-city-select option, #prayer-city-select option { background: #ffffff; color: #111827; }
